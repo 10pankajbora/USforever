@@ -1,0 +1,15 @@
+Alternative: The "No-Git" Fastest Way (Netlify Drop)
+
+If you don't want to use GitHub and just want it online right now, you can use Netlify Drop:
+
+Open your terminal in your project folder (e.g., /Users/pankajbora/Downloads/project/) and run this command to build your project: npm run build
+
+This will create a new folder named dist inside your project.
+
+Go to Netlify Drop.
+
+Drag and drop that dist folder into the circle on the web page.
+
+Netlify will instantly give you a live link!
+
+(Note: If you use this method, anytime you change the code, you'll have to run npm run build again and drag the new dist folder into Netlify to update it).
